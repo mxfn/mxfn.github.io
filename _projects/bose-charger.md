@@ -3,7 +3,7 @@ layout: page
 title: Bose Charger
 description: Apr - May 2026
 img: assets/img/bose_charger/gerber.png
-importance: 3
+importance: 4
 category: Featured
 related_publications: false
 ---

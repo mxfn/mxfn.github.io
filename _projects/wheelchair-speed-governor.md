@@ -3,7 +3,7 @@ layout: page
 title: Wheelchair Speed Governor
 description: Sep - Dec 2022
 img: assets/img/wheelchair/main_view.jpg
-importance: 4
+importance: 5
 category: More Projects
 related_publications: false
 ---

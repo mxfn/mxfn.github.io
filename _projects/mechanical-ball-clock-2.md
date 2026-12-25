@@ -3,7 +3,7 @@ layout: page
 title: Mechanical Ball Clock 2
 description: Jan 2021 - Aug 2026
 img: assets/img/mechanical_ball_clock_2/mechanical_ball_clock_2.jpg
-importance: 1
+importance: 2
 category: Featured
 related_publications: false
 ---

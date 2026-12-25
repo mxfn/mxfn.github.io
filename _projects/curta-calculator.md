@@ -3,7 +3,7 @@ layout: page
 title: Curta Calculator
 description: Aug 2024 - Feb 2025
 img: assets/img/curta_calculator/curta_calculator.jpg
-importance: 6
+importance: 7
 category: More Projects
 related_publications: false
 ---

@@ -3,7 +3,7 @@ layout: page
 title: Jenga Calculator
 description: Apr - Jul 2016
 img: assets/img/jenga_calculator/jenga_calculator.JPG
-importance: 1
+importance: 2
 category: More Projects
 related_publications: false
 ---

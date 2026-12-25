@@ -3,7 +3,7 @@ layout: page
 title: Reverse Engineering a Bikeshare Bike
 description: Feb - Mar 2025
 img: assets/img/Bluebike/bluebike.jpg
-importance: 0.5
+importance: 1
 category: More Projects
 related_publications: false
 ---
