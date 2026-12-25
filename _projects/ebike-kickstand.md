@@ -3,7 +3,7 @@ layout: page
 title: CNC Milled Kickstand
 description: Sep 2023
 img: assets/img/kickstand/full_kickstand.jpg
-importance: 6
+importance: 5
 category: More Projects
 related_publications: false
 ---
