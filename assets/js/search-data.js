@@ -460,8 +460,8 @@ ninja.data = [{
           description: "May 2024",
           section: "Projects",handler: () => {
               window.location.href = "/projects/backdrive-resistant-mechanism/";
-            },},{id: "projects-reverse-engineering-a-bluebike",
-          title: 'Reverse Engineering a Bluebike',
+            },},{id: "projects-reverse-engineering-a-bikeshare-bike",
+          title: 'Reverse Engineering a Bikeshare Bike',
           description: "Feb - Mar 2025",
           section: "Projects",handler: () => {
               window.location.href = "/projects/bluebike/";
@@ -595,6 +595,11 @@ ninja.data = [{
           description: "Nov 2023 - Mar 2024",
           section: "Projects",handler: () => {
               window.location.href = "/projects/single-use-mechanisms/";
+            },},{id: "projects-space",
+          title: 'Space',
+          description: "Nov 2026",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/space/";
             },},{id: "projects-split-ring-gearbox",
           title: 'Split Ring Gearbox',
           description: "May 2018",
